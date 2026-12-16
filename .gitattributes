@@ -1,0 +1,3 @@
+# Mark vendored third-party integrations so GitHub language stats reflect Forge's Node.js/TypeScript codebase
+integrations/ai-memory/** linguist-vendored
+integrations/startup-user-simulator/** linguist-vendored
