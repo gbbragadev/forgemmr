@@ -1,12 +1,12 @@
 <!-- EN-SUMMARY:START -->
 ## English summary
 
-**Forge (`forgemmr`)** is a profile-driven, discovery-first multi-agent orchestrator written in **Node.js and TypeScript** (`thesis -> evidence -> experiment -> product`). Full documentation in Portuguese follows below.
+**Forge (`forgemmr`)** is a profile-driven, discovery-first multi-agent orchestrator written in **Node.js (JavaScript & TypeScript)** (`thesis -> evidence -> experiment -> product`). Full documentation in Portuguese follows below.
 
 - **Control plane:** keyboard-first TUI (`npm run tui`) + HTTP/SSE cockpit (`maestro/server.mjs`), durable per-app state and isolated per-app git repositories (`apps/<app>/.git`) for concurrent pipelines.
 - **Human-in-the-loop governance:** external boundaries (promoting a thesis, starting a build, outreach, publishing, deploy and spend) require explicit human confirmation. Synthetic scores never unlock builds without verified external evidence.
 - **Multi-CLI routing & reliability:** dispatches jobs across subscription coding agent CLIs with cooldown/fallback routing, a dedicated prompt-improver guard, quota-free E2E dry runs and **204 tests**.
-- **Note on language stats:** `integrations/ai-memory` is a vendored Rust dependency; Forge itself is JavaScript/TypeScript.
+- **Note on language stats:** `integrations/ai-memory` is a vendored Rust dependency; Forge itself is primarily JavaScript with TypeScript components.
 
 ---
 <!-- EN-SUMMARY:END -->
